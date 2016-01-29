@@ -9,4 +9,4 @@
 ## 主な機能
 * [LitroKeyboard](https://github.com/oshiimizunohuta/litrokeyboard/wiki)で作成したサウンドデータを再生します。
 * スマホで動作します。(2016.01.29現在ちょっと重いです。)
-* ツイッター上で再生できます。
+* ツイッター上で再生できます。([Twitter Card](https://twitter.com/LitroSound/status/639993217006497792))
